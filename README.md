@@ -24,3 +24,41 @@ This repository solves a non-convex two-dimensional dynamic pricing Bellman equa
 | 3a. Partial Rule ($\kappa_0=0.011, \gamma_0=0.0$) | 0.00 | 8.00% | 3.87% | 37.4% | 8.0% | 0.15 | 0.306 | +68.7% |
 | 3b. Partial Rule ($\kappa_0=0.011, \gamma_0=0.9$) | 0.58 | 5.41% | 6.90% | 16.0% | 18.8% | 0.78 | 0.406 | +58.5% |
 | 4. Full De-Salience Rule ($\kappa_0=0.005$) | 0.00 | 8.00% | 3.87% | 37.4% | 8.0% | 0.15 | 0.155 | +84.2% |
+
+
+## Replication Instructions
+
+### Requirements
+
+* **Julia** $\ge 1.9$
+* Package: `Plots` (standard libraries used: `Base.Threads`, `Printf`, `Random`, `Statistics`)
+
+### Setup & Execution
+
+Install `Plots` once from the Julia REPL:
+
+```julia
+using Pkg
+Pkg.add("Plots")
+
+```
+
+Run the baseline Bellman solver and the Rational Inattention fixed-point analysis with multithreading enabled:
+
+```bash
+julia -t auto solve_salience_bellman.jl
+julia -t auto solve_salience_fixedpoint.jl
+
+```
+
+*Runtime benchmark:* `solve_salience_fixedpoint.jl` (250 common-random-numbers Monte Carlo paths $\times$ 240 months, warm-started VFI with Howard improvement, and 21-point best-response curves) executes in **~31 seconds** on 12 CPU threads.
+
+---
+
+## Citation & Contact
+
+If you reference this working paper or code, please cite:
+
+> Ebrahimian, Farhad (2026). *"Salience-Driven Price Rigidity, Asymmetric Elasticity, and Dynamic Salience Traps."* Working Paper.
+
+**Contact:** Farhad Ebrahimian — `Febrahimian@gmail.com`
