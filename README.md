@@ -59,6 +59,6 @@ julia -t auto solve_salience_fixedpoint.jl
 
 If you reference this working paper or code, please cite:
 
-> Ebrahimian, Farhad (2026). *"Salience-Driven Price Rigidity, Asymmetric Elasticity, and Dynamic Salience Traps."* Working Paper.
+> Ebrahimian, Farhad, *"Salience-Driven Price Rigidity, Asymmetric Elasticity, and Dynamic Salience Traps"* (June 01, 2026). Available at SSRN: https://ssrn.com/abstract=7821418 or http://dx.doi.org/10.2139/ssrn.7821418
 
 **Contact:** Farhad Ebrahimian — `Febrahimian@gmail.com`
